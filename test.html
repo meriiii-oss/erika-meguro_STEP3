@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>TNG Cafe</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+ 
+ <!--　ヘッダー　-->
+ <header>
+    <h1>TNG Cafe</h1>
+    <p><em>心安らぐ一杯をあなたに</em></p>
+ </header>
+
+ <!--　ナビゲーション　-->
+ <nav>
+ <!--　リンク3つ　-->
+    <ul>
+        <li><a href="#section1">About Us</a></li>
+        <li><a href="#section2">Menu</a></li>
+        <li><a href="#section3">Contact</a></li>
+    </ul>
+</nav>
+
+ <!--　メイン　-->
+ <main>
+
+ <!--　セクション1　AboutUs　-->
+  <section id="section1">
+    <h2>About Us</h2>
+    <p>
+     TNGCafeは自然の香りに包まれたリラックス空間を提供しています。<br>
+     自家焙煎のコーヒーと手作りスイーツで、穏やかな時間をお過ごしください。
+    </p>
+    <div class="cafe">
+      <img src="Photo01.jpg" alt="カフェの写真" width="300">
+    </div>
+  </section>
+
+ <!--　セクション2　Menu　-->
+  <section id="section2">
+    <h2>Menu</h2><br>
+    <div class="cards">
+    <section class="card">
+      <img src="Photo02.jpg" alt="コーヒー" width="300"><br>
+        <p>ブレンドコーヒー</p><br>
+    </section>
+
+    <section class="card">
+        <img src="Photo03.jpg" alt="ケーキ" width="300"><br>
+        <p>ベイクドチーズケーキ</p><br>
+    </section>
+
+    <section class="card">
+        <img src="Photo04.jpg" alt="ラテ" width="300"><br>
+        <p>カフェラテ</p>
+    </section>
+    </div>
+  </section>
+
+ <!--　セクション3　Contact　-->
+  <section id="section3">
+    <h2>Contact</h2>
+    <form action="#" method="post">
+        <label for="name">お名前：</label><br>
+        <input type="text" id="name" name="name"><br>
+
+        <label for="email">メールアドレス：</label><br>
+        <input type="email" id="email" name="email"><br>
+
+        <label for="message">お問い合わせ内容：</label><br>
+        <textarea id="message" name="name" rows="4"></textarea><br>
+
+        <button type="submit">送信</button>
+    </form>
+  </section>
+ </main>
+
+ <!--　フッター　-->
+ <footer>
+    <p>&copy; 20〇〇 TNG Cafe</p>
+ </footer>
+
+</body>
+</html>

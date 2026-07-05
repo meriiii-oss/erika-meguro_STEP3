@@ -1,0 +1,206 @@
+/*　bodyの設定　*/
+body{
+    /*　フォントはYuGoticなど読みやすい書体　*/
+    font-family:'Yu Gothic', 'Helvetica', 'sans-serif';
+
+    /*　背景職は淡い色　*/
+    background-color: #faf8f5;
+
+    /*　文字色は黒またはグレー　*/
+    color: #333;
+
+    /*　行間を広めに設定する　*/
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* 各要素に余白をつけて整えましょう */
+main, section, header, footer, nav {
+    padding: 20px;
+}
+
+/*　<header>のデザイン　*/
+header{
+    /*　背景色を設定　*/
+    background-color: #3C6E47;
+
+    /*　文字色は白　*/
+    color: white;
+
+    /*　中央揃えにする　*/
+    text-align: center;
+    margin: 0;
+    padding: 1em;
+}
+
+header p{
+    font-size: 0.8em;
+    margin: 0px;
+}
+
+/*　<nav>のデザイン　*/
+nav{
+    /*　背景色を設定　*/
+    background-color: #3C6E47;
+    text-align: center;
+
+    /*　文字色は白　*/
+    color: white;
+    margin: 0;
+    padding:  -10px 0 10px;
+}
+
+nav ul{
+    list-style: none;
+    /*　横並びにする　*/
+    display: flex;
+    
+    /*　中央揃えにする　*/
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+nav a {
+    /* 下線を消す */
+    text-decoration: none;
+
+    /* リンクの文字色と太さを設定 */
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    /*　ホバー時に色を変更　*/
+    color: #4CAF50;
+
+    /* 太字で強調 */
+    font-weight: bold;
+    
+    /* TODO: 下線を表示 */
+    text-decoration: underline;
+}
+
+
+/*　<section1 AboutUs>　*/
+section{
+    text-align: center;
+    margin-top: 30px;
+    padding: 0;
+}
+
+section h2{
+    /*　<h2>タグを強調　*/
+    display: inline-block;
+    border-bottom: 2px solid #419244;
+    color: #3C6E47;
+}
+
+.cafe img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 50px;
+    padding: 0;
+}
+
+.cards{
+    /*　メニューのデザイン　*/
+    /*　カード風にする　*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2em;
+}
+
+.card{
+    background-color: white;
+    width: 280px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+    padding: 15px;
+}
+
+.card img{
+    /*　<画像に角丸をつける>　*/
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    display: flex;
+}
+
+
+.card:hover {
+    /*　ホバー時にbox-shadowを適用　*/
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+/*　フォームのデザイン　*/
+form{
+    width: 500px;
+    margin: 0 auto; 
+    text-align: left; 
+}
+
+/*　入力欄とボタンを同じ幅にする　*/
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    height: 0;
+}
+
+/*　ボタンのデザイン　*/
+button{
+    width: 100%;
+    /*　背景色を設定　*/
+    background-color: #419244;
+    color: white;
+    border:none;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+}
+
+button:hover {
+    /*　ホバー時の色を設定　*/
+    background-color: #3C6E47;
+  }
+
+
+/*　フッターのデザイン　*/
+footer {
+    /*　背景色を設定　*/
+    background-color: #3C6E47;
+  
+    /*　文字色は白　*/
+    color: white;
+  
+    /*　中央揃えにする　*/
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+  }
+
+
+
